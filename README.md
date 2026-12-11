@@ -34,8 +34,10 @@ by Apple).
 - Mac folders shared as drives on the remote computer, for every connection or per connection.
 - The keyboard behaves like a Mac's: left ⌘ acts as Ctrl (⌘C, ⌘V), right ⌘ is the Windows key.
 - The window resizes the remote desktop to fit, and sound plays on the Mac.
-- Live traffic and round-trip time in the title bar, and a Reconnect button. After a network drop the
-  session reconnects by itself.
+- The title bar shows live traffic, the ping to the server and how long the session has been connected.
+  After a network drop the session reconnects by itself.
+- Connection History: every session with its connected time, data and how it ended, open sessions live,
+  and totals per connection.
 - Clear explanations when a connection fails (wrong password, server unreachable, session taken over…)
   with the next step to take.
 
@@ -104,7 +106,7 @@ shows what changed, downloads the installer and opens it. Nothing is installed w
 
 ## Where RDPilot keeps your data
 
-- Connections and settings: `~/Library/Application Support/RDPilot`
+- Connections, settings and the Connection History: `~/Library/Application Support/RDPilot`
 - Passwords: the macOS Keychain
 - Session logs (passwords hidden, the newest 30): `~/Library/Logs/RDPilot`
 
@@ -119,6 +121,9 @@ shows what changed, downloads the installer and opens it. Nothing is installed w
 
 Full notes for every version are on the [Releases](../../releases) page.
 
+- **[0.2.3](../../releases/tag/v0.2.3)**: Connection History, with open sessions live and totals per
+  connection; traffic, ping and connected time shown apart in the title bar; Reconnect and several
+  full-screen sessions opened together stay full screen; Dock menu lists each session once.
 - **[0.2.2](../../releases/tag/v0.2.2)**: no white or grey screen before the desktop appears; a failed
   login in full screen no longer leaves a black screen; session logs are saved for troubleshooting.
 - **[0.2.1](../../releases/tag/v0.2.1)**: security update (safer imports, no fallback to old RDP security,
