@@ -121,6 +121,9 @@ shows what changed, downloads the installer and opens it. Nothing is installed w
 
 Full notes for every version are on the [Releases](../../releases) page.
 
+- **[0.2.4](../../releases/tag/v0.2.4)**: a notice with Reconnect when the server stops answering;
+  reconnecting no longer waits for every retry; pasting files copied in Windows into Finder works;
+  right-click an open connection to disconnect it; faster drawing, paused while hidden; memory leak fixed.
 - **[0.2.3](../../releases/tag/v0.2.3)**: Connection History, with open sessions live and totals per
   connection; traffic, ping and connected time shown apart in the title bar; Reconnect and several
   full-screen sessions opened together stay full screen; Dock menu lists each session once.
